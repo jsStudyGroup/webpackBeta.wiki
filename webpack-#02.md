@@ -6,7 +6,7 @@
 
 >[NodeJs 설치링크](https://nodejs.org/ko/download/)
 
-링크로 가서 자기 운영체제에 맞춰 다운로드 후에 설치해 주세요.
+링크로 가서 자기 운영체제에 맞게 다운로드 후에 설치해 주세요.
 
 에디터는 [Atom](https://atom.io/)이나 [Visual Studio Code](https://code.visualstudio.com/)를 추천합니다. <br>
 저는 "Visual Studio Code" 위주로 설명 하겠습니다. <br>(줄여서 "vc"라고 하겠습니다.) <br>
