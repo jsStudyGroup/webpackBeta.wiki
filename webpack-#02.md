@@ -31,7 +31,7 @@ npm 이라는 녀석은 Node Packaged Manager의 약자 입니다. <br>
 
 이제 웹팩을 깔아보겠습니다. 우선 webpack3.x버전으로 깔아보겠습니다.
 
-    npm i --save-dev webpack3.x
+    npm i --save-dev webpack@3.x
 
 웹팩을 devDependencies로 설치 합니다. --save-dev가 devDependencies로 설치한다는 뜻 이며, 이 부분은 "package.json" wiki에서 설명 드리겠습니다.
 
