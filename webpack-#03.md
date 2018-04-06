@@ -13,8 +13,8 @@
 "index.html", "webpack.config.js" 파일을 추가해 주세요.
 
     ├── node_modules      
-    ├── index.html
-    ├── webpack.config.js
+    ├── index.html <-- 추가
+    ├── webpack.config.js <-- 추가
     ├── package-lock.json
     └── package.json   
 
@@ -44,17 +44,12 @@
     ├── node_modules      
     ├── index.html
     ├── webpack.config.js
-    ├─┬ src
-    │ └── index.js
+    ├─┬ src <-- 추가
+    │ └── index.js <-- 추가
     ├── package-lock.json
     └── package.json
 
 "./src/index.js" 파일에 다음 소스를 복사/붙여넣기 해주세요.
-``` javascript
-console.log("webpack")
-```
-
-
 ``` javascript
 const path = require('path')
 
@@ -72,16 +67,28 @@ module.exports = {
 "require"로 모듈을 불러와서 쓸 수 있습니다.<br>
 "path"는 경로를 설정 할 때 쓰입니다.<br>
 (path를 자세히 알고 싶으면 콘솔로 찍어보세요.)<br>
-"entry"는 웹팩으로 번들링을 할 소스들의 시작점 입니다.<br>
+"entry"는 웹팩으로 번들링 할 소스들의 시작점 입니다.<br>
 "output"는 웹팩으로 번들링 된 파일 입니다.
 
 "entry"는 시작 ---> "output"은 결과 이렇게 되겠네요.
 
 "__dirname" 현재 폴더, "resolve"는 오른쪽에서 부터 경로를 합쳐 나갑니다. "join"으로도 쓸 수 있습니다.
 
+"join"은 이전 인수와 연결하지만 "resolve"는 루트 디렉토리로 간주하고 모든 이전 경로를 무시합니다 "./" cd 경로에 각 인수를 사용하여 실행 한 결과로 생각해 보겠습니다.
+
+    path.join('/a', '/b') // Outputs '/a/b'
+
+    path.resolve('/a', '/b') // Outputs '/b'
+
+위에 아웃풋 결과를 보시면 이해가 되실 것 같습니다.
+
+"path.resolve"는 항상 절대 URL을 생성하고 이 경로를 해결하기 위해 작업 디렉토리를 기본으로 사용한다는 것입니다. 
+
+그러나 "__dirname"을 절대 경로를 사용하면, "join"과 "resolve"는 동일한 역활을 합니다.
+
 "path.resolve(__dirname, 'dist')"를 해석하면, 경로는 "dist" 폴더로 부터 현재 위치, 즉 현재위치에서 "dist"의 경로이며,
 
-위와 같이 경로를 path를 설정 하면 경로는'./dist/bundle.js' 입니다.
+위와 같이 경로를 path를 설정 하면 경로는'./dist/bundle.js' 입니다. <br> 
 
 
 "package.json"  파일을 열어 "scripts" 부분을 아래와 같이 해주세요.
@@ -95,7 +102,7 @@ module.exports = {
     
     npm run build
 
-"npm run" + "name" 을 콘솔에 입력하면 그에 해당하는 "scripts"가 실행 됩니다. 현재는 "build"를 사용했는데, 현재 위치의 npm에서 "webpack"을 실행하게 했습니다. 그러니까 실제로 실행되는 건 "webpack"입니다.
+"npm run" + "name" 을 콘솔에 입력하면 그에 해당하는 "scripts"가 실행 됩니다. 현재는 "build"를 사용했는데, 작업경로의 npm에서 "webpack"을 실행하게 했습니다. 그러니까 실제로 실행되는 건 "webpack"입니다.
 
 만약 글로벌로 웹팩을 설정했다면,
 콘솔에 webpack으로 입력을 하셔도 됩니다.
