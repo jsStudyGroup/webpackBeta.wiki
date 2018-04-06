@@ -39,17 +39,6 @@
 "webpack.config.js" 파일에 다음 소스를 복사/붙여넣기 해주세요. <br>
 "webpack.config.js" 파일이 웹팩 설정 입니다.
 
-"src" 폴더를 만들고, 그 안에 "index.js"를 만듭니다.
-
-    ├── node_modules      
-    ├── index.html
-    ├── webpack.config.js
-    ├─┬ src <-- 추가
-    │ └── index.js <-- 추가
-    ├── package-lock.json
-    └── package.json
-
-"./src/index.js" 파일에 다음 소스를 복사/붙여넣기 해주세요.
 ``` javascript
 const path = require('path')
 
@@ -62,6 +51,21 @@ module.exports = {
         path: path.resolve(__dirname, 'dist')
     }
 }
+```
+
+"src" 폴더를 만들고, 그 안에 "index.js"를 만듭니다.
+
+    ├── node_modules      
+    ├── index.html
+    ├── webpack.config.js
+    ├─┬ src <-- 추가
+    │ └── index.js <-- 추가
+    ├── package-lock.json
+    └── package.json
+
+"./src/index.js" 파일에 다음 소스를 복사/붙여넣기 해주세요.
+``` javascript
+console.log("webpack!!")
 ```
 
 "require"로 모듈을 불러와서 쓸 수 있습니다."path"는 경로를 설정 할 때 쓰입니다.<br>
@@ -111,7 +115,7 @@ module.exports = {
     ├── package-lock.json
     └── package.json
 
-"index.html" 파일을 실행하고 브라우저에서 콘솔창을 보시면 "webpack"이 나옵니다.
+"index.html" 파일을 실행하고 브라우저에서 콘솔창을 보시면 "webpack!!"이 나옵니다.
 
 만약 오타가 있거나, 제데로 설정이 안되면 번들링 되지 않습니다.
 
