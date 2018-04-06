@@ -72,25 +72,17 @@ module.exports = {
 
 "entry"는 시작 ---> "output"은 결과 이렇게 되겠네요.
 
-"__dirname" 현재 폴더, "resolve"는 오른쪽에서 부터 경로를 합쳐 나갑니다. "join"으로도 쓸 수 있습니다.
+"__dirname" 현재 폴더, "resolve"에 경로를 설정 했습니다. "join"으로도 쓸 수 있습니다.
 
 "join"은 이전 인수와 연결하지만 "resolve"는 루트 디렉토리로 간주하고 모든 이전 경로를 무시합니다 "./" cd 경로에 각 인수를 사용하여 실행 한 결과로 생각해 보겠습니다.
 
-    path.join('/a', '/b') // Outputs '/a/b'
+    path.join('/21323', '/a', '/b') // Outputs '/21323/a/b'
 
-    path.resolve('/a', '/b') // Outputs '/b'
+    path.resolve('/21323', '/a', '/b') // Outputs '/b'
 
 위에 아웃풋 결과를 보시면 이해가 되실 것 같습니다.
 
-"path.resolve"는 항상 절대 URL을 생성하고 이 경로를 해결하기 위해 작업 디렉토리를 기본으로 사용한다는 것입니다. 
-
-그러나 "__dirname"을 절대 경로를 사용하면, "join"과 "resolve"는 동일한 역활을 합니다.
-
-"path.resolve(__dirname, 'dist')"를 해석하면, 경로는 "dist" 폴더로 부터 현재 위치, 즉 현재위치에서 "dist"의 경로이며,
-
-위와 같이 경로를 path를 설정 하면 경로는'./dist/bundle.js' 입니다. <br> 
-
-
+"path.resolve(__dirname, 'dist')"를 해석하면, './dist/bundle.js' 입니다.<br>
 "package.json"  파일을 열어 "scripts" 부분을 아래와 같이 해주세요.
 ``` javascript
 "scripts": {
