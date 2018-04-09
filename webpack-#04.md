@@ -454,6 +454,7 @@ body {
 css로 되있는 파일을 scss로 바꾸고 테스트 해봅니다.
 
 우선 "src/index.js"에서 파일 확장자를 변경합니다.
+
     require('./css/common.scss')
 
 "common.css"를 "common.scss"로 바꾼 후 아래와 같이 코드를 변경 합니다.
