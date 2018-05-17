@@ -16,7 +16,7 @@
     - ```cross-env NODE_ENV=development``` 노드의 환경변수를 ```development```로 설정. 아래에 좀 더 자세히 설명합니다.
     - ```webpack-dev-server``` 웹팩의 개발서버를 실행하고, ```--open``` 옵션을 사용하여 바로 기본 브라우저에서 개발서버가 열리게 설정하였습니다. ```--hot```은 파일이 수정/저장 되었을 때, 수정된 부분만 실시간으로 새로고침 되는 옵션입니다.([HMR](https://webpack.js.org/concepts/hot-module-replacement/)) ```--inline```을 주면 페이지 전체를 새로고침 합니다.
     - webpack.config 파일에 ```devServer```를 아래와 같이 추가 가능합니다.
-```json
+```
 devServer: {
     hot: true,
     inline: true,
