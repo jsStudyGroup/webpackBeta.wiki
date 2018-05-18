@@ -79,4 +79,4 @@ if (process.env.NODE_ENV === 'production') {
 
 위 내용들은 아주 기본적인 사용 방법이고, 실제로는 더 복잡하고 다양하게 환경변수를 사용 할 수있습니다.
 
-현재까지 [webpack-config](https://github.com/jsStudyGroup/webpackBeta)
+현재까지 [webpack-config](https://github.com/jsStudyGroup/webpackBeta/tree/webpack%2306)
